@@ -90,7 +90,9 @@
     // 8. Obtener subcadena
     echo "<h3>8. Subcadena</h3>";
     $cadena = "Devuelve una parte del string definida por los parametros start y length.";
-    $subcadena = substr($cadena, 33, 24);
+    $buscarSubcadena = "definida por los parametros";
+    $inicio = strpos($cadena, $buscarSubcadena);
+    $subcadena = substr($cadena, $inicio, strlen($buscarSubcadena));
     echo $subcadena . "<br>";
 
     // 9. Cantidad de caracteres de la frase
